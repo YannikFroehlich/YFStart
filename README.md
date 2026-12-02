@@ -32,7 +32,7 @@ Eigene Seite für „Neuer Tab“ in Chrome:
   YFRemote-Empfangsordner (Standard: `Dokumente\YFRemote`)
 - Tastenkürzel: `/` springt in die Suche, `1` bis `9` öffnet die Verknüpfungen im Hauptbereich
   (mit Umschalt im neuen Tab), `Esc` verlässt die Suche
-- Rechner in der Suche: `17*23`, `(2+3)^2`, `wurzel(2)` zeigen das Ergebnis schon beim Tippen, Klick kopiert es
+- Rechner in der Suche: `17*23`, `(2+3)^2`, `wurzel(2)`, Prozentrechnung (`20% von 350`, `200 + 19%`), Funktionen (`abs`, `log`, `sin`, `5!`) und Einheiten (`100 km in mi`, `25 c in f`) zeigen das Ergebnis schon beim Tippen, Klick kopiert es
 - Wettervorhersage für sechs Tage beim Überfahren des Wetters
 - Begrüßung nach Tageszeit über der Uhr, optional mit Namen (⚙ → **Einstellungen**)
 - Auslastung, Musikanzeige, Vorschaubild, Datei senden, Zwischenablage, Timer, Rechner und Tastenkürzel lassen sich unter
